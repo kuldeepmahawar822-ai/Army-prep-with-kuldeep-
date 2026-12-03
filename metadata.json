@@ -1,0 +1,8 @@
+{
+  "name": "ARMY PREP WITH KULDEEP",
+  "description": "Indian Army Agniveer and defense recruitment exam preparation platform with video courses, negative-marking online test series, bilingual study material, and Super Admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

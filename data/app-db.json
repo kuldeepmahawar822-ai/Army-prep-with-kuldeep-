@@ -1,0 +1,951 @@
+{
+  "appSettings": {
+    "appName": "ARMY PREP WITH KULDEEP",
+    "tagline": "Your Army Dream, Our Mission",
+    "logoUrl": "/src/assets/images/army_prep_emblem_1796288233572.jpg",
+    "bannerUrl": "/src/assets/images/hero_agniveer_banner_1796288235676.jpg",
+    "examTitle": "Agniveer Common Entrance Exam (CEE)",
+    "examTitleHi": "अग्निवीर सामान्य प्रवेश परीक्षा (CEE)",
+    "examDate": "2027-01-14",
+    "contactPhone": "+91 98765 43210",
+    "contactEmail": "support@armyprepwithkuldeep.in",
+    "youtubeUrl": "https://youtube.com",
+    "telegramUrl": "https://t.me",
+    "instagramUrl": "https://instagram.com",
+    "aboutUs": "ARMY PREP WITH KULDEEP is an independent educational coaching platform dedicated to helping aspirants prepare for Indian Army Agniveer recruitment examinations through structured video lessons, bilingual notes, and negative-marking mock test series. Disclaimer: We are NOT officially affiliated with the Indian Army or the Government of India, and we do not guarantee recruitment or selection.",
+    "privacyPolicy": "Student profile details, test analytics, and enrollment records are used strictly for educational progress tracking and certificate verification. We never sell or share student data with third parties.",
+    "termsConditions": "All study notes, test papers, and lecture recordings are licensed for individual student preparation only. Sharing paid account credentials or redistributing test banks is prohibited.",
+    "updatedAt": "2026-12-03T09:28:00.014Z",
+    "paymentConfig": {
+      "mode": "both",
+      "upiId": "kuldeep@upi",
+      "upiPayeeName": "Kuldeep Singh · Army Prep",
+      "upiQrUrl": "",
+      "razorpayKeyId": "",
+      "razorpayKeySecret": "",
+      "razorpayEnabled": false
+    },
+    "uiControls": [
+      {
+        "id": "nav_home",
+        "group": "nav",
+        "labelEn": "Home",
+        "labelHi": "होम",
+        "visible": true
+      },
+      {
+        "id": "nav_courses",
+        "group": "nav",
+        "labelEn": "Courses",
+        "labelHi": "कोर्स",
+        "visible": true
+      },
+      {
+        "id": "nav_tests",
+        "group": "nav",
+        "labelEn": "Test Series",
+        "labelHi": "टेस्ट सीरीज",
+        "visible": true
+      },
+      {
+        "id": "nav_study",
+        "group": "nav",
+        "labelEn": "Study Notes",
+        "labelHi": "स्टडी नोट्स",
+        "visible": true
+      },
+      {
+        "id": "nav_profile",
+        "group": "nav",
+        "labelEn": "Profile",
+        "labelHi": "प्रोफ़ाइल",
+        "visible": true
+      },
+      {
+        "id": "btn_explore_courses",
+        "group": "button",
+        "labelEn": "Explore Batches",
+        "labelHi": "बैच देखें",
+        "visible": true
+      },
+      {
+        "id": "btn_start_mock",
+        "group": "button",
+        "labelEn": "Start Free Quiz",
+        "labelHi": "निःशुल्क क्विज़ शुरू करें",
+        "visible": true
+      },
+      {
+        "id": "btn_enroll",
+        "group": "button",
+        "labelEn": "Enroll Now",
+        "labelHi": "अभी जुड़ें",
+        "visible": true
+      },
+      {
+        "id": "btn_certificate",
+        "group": "button",
+        "labelEn": "Generate Completion Certificate",
+        "labelHi": "प्रमाणपत्र प्राप्त करें",
+        "visible": true
+      },
+      {
+        "id": "btn_ask_doubt",
+        "group": "button",
+        "labelEn": "Submit Doubt",
+        "labelHi": "संदेह पूछें",
+        "visible": true
+      }
+    ]
+  },
+  "users": [
+    {
+      "id": "u-super-kuldeep",
+      "studentCode": "APK-FOUNDER1",
+      "fullName": "Kuldeep Singh",
+      "email": "kuldeep@armyprep.in",
+      "mobile": "9876543210",
+      "state": "Rajasthan",
+      "district": "Jaipur",
+      "role": "super_admin",
+      "passwordHash": "0de15e6889d12b7474049c72c0ea7c065e2ca5034ead93a8ff4d12495e16de82",
+      "isBlocked": false,
+      "preferredLanguage": "en",
+      "createdAt": "2026-01-10T08:00:00.000Z"
+    },
+    {
+      "id": "u-admin-1",
+      "studentCode": "APK-ADMIN002",
+      "fullName": "Maj. Rajeev Verma (Retd.)",
+      "email": "admin@armyprep.in",
+      "mobile": "9876543211",
+      "state": "Uttarakhand",
+      "district": "Dehradun",
+      "role": "admin",
+      "passwordHash": "0de15e6889d12b7474049c72c0ea7c065e2ca5034ead93a8ff4d12495e16de82",
+      "isBlocked": false,
+      "preferredLanguage": "en",
+      "createdAt": "2026-01-15T08:00:00.000Z"
+    },
+    {
+      "id": "u-teacher-1",
+      "studentCode": "APK-FACULTY3",
+      "fullName": "Ankit Sharma",
+      "email": "teacher@armyprep.in",
+      "mobile": "9876543212",
+      "state": "Haryana",
+      "district": "Rohtak",
+      "role": "teacher",
+      "passwordHash": "0de15e6889d12b7474049c72c0ea7c065e2ca5034ead93a8ff4d12495e16de82",
+      "isBlocked": false,
+      "preferredLanguage": "en",
+      "createdAt": "2026-01-20T08:00:00.000Z"
+    },
+    {
+      "id": "u-student-1",
+      "studentCode": "APK-CADET101",
+      "fullName": "Surya Pratap Singh",
+      "email": "cadetsurya@armyprep.in",
+      "mobile": "9811223344",
+      "state": "Uttar Pradesh",
+      "district": "Agra",
+      "role": "student",
+      "passwordHash": "0de15e6889d12b7474049c72c0ea7c065e2ca5034ead93a8ff4d12495e16de82",
+      "isBlocked": false,
+      "preferredLanguage": "en",
+      "createdAt": "2026-02-01T08:00:00.000Z"
+    },
+    {
+      "id": "u-student-2",
+      "studentCode": "APK-CADET102",
+      "fullName": "Vikramjit Gill",
+      "email": "vikram@armyprep.in",
+      "mobile": "9811223345",
+      "state": "Punjab",
+      "district": "Patiala",
+      "role": "student",
+      "passwordHash": "0de15e6889d12b7474049c72c0ea7c065e2ca5034ead93a8ff4d12495e16de82",
+      "isBlocked": false,
+      "preferredLanguage": "en",
+      "createdAt": "2026-02-04T08:00:00.000Z"
+    },
+    {
+      "id": "u-student-3",
+      "studentCode": "APK-CADET103",
+      "fullName": "Deepak Negi",
+      "email": "deepak@armyprep.in",
+      "mobile": "9811223346",
+      "state": "Himachal Pradesh",
+      "district": "Mandi",
+      "role": "student",
+      "passwordHash": "0de15e6889d12b7474049c72c0ea7c065e2ca5034ead93a8ff4d12495e16de82",
+      "isBlocked": false,
+      "preferredLanguage": "hi",
+      "createdAt": "2026-02-07T08:00:00.000Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-agniveer-gd",
+      "title": "Agniveer GD Complete Batch 2026",
+      "titleHi": "अग्निवीर जीडी संपूर्ण बैच 2026",
+      "category": "Indian Army Agniveer GD",
+      "description": "Full CEE syllabus coverage across General Knowledge, General Science, Mathematics, and Logical Reasoning with chapter tests and bilingual notes.",
+      "descriptionHi": "सामान्य ज्ञान, सामान्य विज्ञान, गणित और तर्कशक्ति का संपूर्ण CEE पाठ्यक्रम, अध्यायवार टेस्ट व द्विभाषी नोट्स सहित।",
+      "thumbnailUrl": "/src/assets/images/course_agniveer_gd_1796288235167.jpg",
+      "teacherName": "Kuldeep Singh",
+      "durationText": "6 Months",
+      "price": 999,
+      "isFree": false,
+      "isPublished": true,
+      "createdAt": "2026-01-12T08:00:00.000Z"
+    },
+    {
+      "id": "c-foundation",
+      "title": "Army Foundation Free Starter",
+      "titleHi": "आर्मी फाउंडेशन निःशुल्क स्टार्टर",
+      "category": "Army Foundation Course",
+      "description": "Complete exam orientation, CEE pattern breakdown, physical fitness readiness schedule, and foundational GK & Arithmetic classes.",
+      "descriptionHi": "संपूर्ण परीक्षा मार्गदर्शन, CEE पैटर्न विश्लेषण, शारीरिक फिटनेस योजना तथा आधारभूत सामान्य ज्ञान व गणित कक्षाएं।",
+      "thumbnailUrl": "/src/assets/images/course_foundation_1796288235585.jpg",
+      "teacherName": "Kuldeep Singh",
+      "durationText": "1 Month",
+      "price": 0,
+      "isFree": true,
+      "isPublished": true,
+      "createdAt": "2026-01-15T08:00:00.000Z"
+    },
+    {
+      "id": "c-agniveer-tech",
+      "title": "Agniveer Technical Physics & Maths",
+      "titleHi": "अग्निवीर टेक्निकल भौतिकी एवं गणित",
+      "category": "Agniveer Technical",
+      "description": "Targeted 10+2 level Physics, Chemistry, and Technical Mathematics module engineered for Technical & Aviation/Ammunition Examiner trades.",
+      "descriptionHi": "टेक्निकल व एविएशन ट्रेड के लिए 10+2 स्तर की भौतिकी, रसायन और तकनीकी गणित की विशेष तैयारी।",
+      "thumbnailUrl": "/src/assets/images/course_agniveer_tech_1796288235994.jpg",
+      "teacherName": "Ankit Sharma",
+      "durationText": "5 Months",
+      "price": 1199,
+      "isFree": false,
+      "isPublished": true,
+      "createdAt": "2026-01-18T08:00:00.000Z"
+    },
+    {
+      "id": "c-clerk-skt",
+      "title": "Agniveer Clerk / SKT English & Computer",
+      "titleHi": "अग्निवीर क्लर्क / SKT अंग्रेज़ी व कंप्यूटर",
+      "category": "Agniveer Clerk / SKT",
+      "description": "High-scoring comprehension, grammar rules, MS Office, and computer fundamentals structured for the 200-mark Clerk / Store Keeper CEE.",
+      "descriptionHi": "200 अंकों के क्लर्क / स्टोर कीपर CEE हेतु अंग्रेजी व्याकरण, कॉम्प्रिहेंशन और कंप्यूटर फंडामेंटल्स का विशेष बैच।",
+      "thumbnailUrl": "/src/assets/images/course_agniveer_tech_1796288235994.jpg",
+      "teacherName": "Maj. Rajeev Verma",
+      "durationText": "4 Months",
+      "price": 799,
+      "isFree": false,
+      "isPublished": true,
+      "createdAt": "2026-01-22T08:00:00.000Z"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l-found-1",
+      "courseId": "c-foundation",
+      "chapterName": "Module 01 · Exam Blueprint",
+      "title": "Agniveer CEE Selection Pattern & Cut-Off Strategy",
+      "titleHi": "अग्निवीर CEE चयन पैटर्न व कट-ऑफ रणनीति",
+      "description": "Breakdown of Phase 1 Computer Based Test and Phase 2 Physical Rally scoring.",
+      "durationMinutes": 24,
+      "videoProvider": "recorded",
+      "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "notesSummary": "Phase 1 CEE carries 50 questions (100 Marks) for GD: 15 GK, 15 General Science, 15 Maths, 5 Reasoning. Each correct answer awards +2 marks and each wrong attempt deducts 0.5 marks. Aim for 38+ net correct attempts for top merit safety.",
+      "sortOrder": 1,
+      "isFreePreview": true
+    },
+    {
+      "id": "l-found-2",
+      "courseId": "c-foundation",
+      "chapterName": "Module 02 · Indian Defence Structure",
+      "title": "Commands of Indian Army & Equivalent Ranks",
+      "titleHi": "भारतीय थल सेना के कमान व समकक्ष रैंक",
+      "description": "Complete map of all 7 Indian Army commands and tri-service rank comparisons.",
+      "durationMinutes": 32,
+      "videoProvider": "recorded",
+      "videoUrl": "",
+      "notesSummary": "Indian Army has 7 Commands: Northern (Udhampur), Western (Chandimandir), South Western (Jaipur), Southern (Pune), Eastern (Kolkata), Central (Lucknow), and ARTRAC (Shimla). Chief of Army Staff holds the 4-star General rank.",
+      "sortOrder": 2,
+      "isFreePreview": true
+    },
+    {
+      "id": "l-gd-1",
+      "courseId": "c-agniveer-gd",
+      "chapterName": "Unit 01 · Static General Knowledge",
+      "title": "National Symbols, Neighbouring Borders & Capitals",
+      "titleHi": "राष्ट्रीय प्रतीक, सीमावर्ती देश एवं राजधानियाँ",
+      "description": "High-frequency border lines (Radcliffe, McMahon, Durand) and Indian state capitals.",
+      "durationMinutes": 38,
+      "videoProvider": "recorded",
+      "videoUrl": "",
+      "notesSummary": "India shares its longest international land border with Bangladesh (4,096 km) followed by China (3,488 km) and Pakistan (3,323 km). Radcliffe Line demarcates India-Pakistan; McMahon Line marks India-China Eastern sector.",
+      "sortOrder": 1,
+      "isFreePreview": true
+    },
+    {
+      "id": "l-gd-2",
+      "courseId": "c-agniveer-gd",
+      "chapterName": "Unit 02 · General Science",
+      "title": "SI Units, Motion Laws & Everyday Chemistry",
+      "titleHi": "SI मात्रक, गति के नियम एवं दैनिक रसायन विज्ञान",
+      "description": "Guaranteed 4-5 questions from Newtonian mechanics, vitamins, and acids.",
+      "durationMinutes": 42,
+      "videoProvider": "recorded",
+      "videoUrl": "",
+      "notesSummary": "Force = Mass x Acceleration (SI unit: Newton). Work & Energy unit: Joule. Power unit: Watt. Vitamin C (Ascorbic Acid) deficiency causes Scurvy; Vitamin D prevents Rickets.",
+      "sortOrder": 2,
+      "isFreePreview": false
+    },
+    {
+      "id": "l-gd-3",
+      "courseId": "c-agniveer-gd",
+      "chapterName": "Unit 03 · Elementary Mathematics",
+      "title": "Percentage, Profit-Loss & Time-Speed-Distance Tricks",
+      "titleHi": "प्रतिशत, लाभ-हानि और समय-दूरी शॉर्ट ट्रिक्स",
+      "description": "Solve Agniveer arithmetic questions in under 35 seconds with ratio shortcuts.",
+      "durationMinutes": 45,
+      "videoProvider": "recorded",
+      "videoUrl": "",
+      "notesSummary": "Convert km/h to m/s by multiplying with 5/18. Convert m/s to km/h by multiplying with 18/5. Successive percentage change formula: a + b + (ab)/100.",
+      "sortOrder": 3,
+      "isFreePreview": false
+    },
+    {
+      "id": "l-tech-1",
+      "courseId": "c-agniveer-tech",
+      "chapterName": "Unit 01 · Mechanics & Optics",
+      "title": "Projectile Motion, Gravitation & Spherical Mirrors",
+      "titleHi": "प्रक्षेप्य गति, गुरुत्वाकर्षण और गोलीय दर्पण",
+      "description": "Formula derivations and numerical drill for Agniveer Technical Physics.",
+      "durationMinutes": 48,
+      "videoProvider": "recorded",
+      "videoUrl": "",
+      "notesSummary": "Maximum horizontal range of a projectile occurs at 45 degrees. Mirror formula: 1/f = 1/v + 1/u. Escape velocity on Earth is 11.2 km/s.",
+      "sortOrder": 1,
+      "isFreePreview": true
+    },
+    {
+      "id": "l-clerk-1",
+      "courseId": "c-clerk-skt",
+      "chapterName": "Unit 01 · Grammar & Computer",
+      "title": "Subject-Verb Agreement & OSI / Memory Units",
+      "titleHi": "सब्जेक्ट-वर्ब एग्रीमेंट व कंप्यूटर मेमोरी इकाइयाँ",
+      "description": "Core 25-question English scoring framework plus MS Shortcut keys.",
+      "durationMinutes": 36,
+      "videoProvider": "recorded",
+      "videoUrl": "",
+      "notesSummary": "1 Byte = 8 Bits; 1 KB = 1024 Bytes. RAM is volatile primary memory; ROM is non-volatile. With \"Neither/Nor\" and \"Either/Or\", the verb agrees with the nearest subject.",
+      "sortOrder": 1,
+      "isFreePreview": true
+    }
+  ],
+  "lessonProgress": [
+    {
+      "userId": "u-student-1",
+      "lessonId": "l-found-1",
+      "completed": true,
+      "updatedAt": "2026-02-05T10:00:00.000Z"
+    },
+    {
+      "userId": "u-student-1",
+      "lessonId": "l-found-2",
+      "completed": true,
+      "updatedAt": "2026-02-06T10:00:00.000Z"
+    },
+    {
+      "userId": "u-student-1",
+      "lessonId": "l-gd-1",
+      "completed": true,
+      "updatedAt": "2026-02-08T10:00:00.000Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr-1",
+      "userId": "u-student-1",
+      "courseId": "c-foundation",
+      "paymentId": null,
+      "enrolledAt": "2026-02-02T09:00:00.000Z"
+    },
+    {
+      "id": "enr-2",
+      "userId": "u-student-1",
+      "courseId": "c-agniveer-gd",
+      "paymentId": "pay-seed-1",
+      "enrolledAt": "2026-02-03T11:30:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "JAIHIND20",
+      "discountPercent": 20,
+      "isActive": true
+    },
+    {
+      "code": "AGNIVEER50",
+      "discountPercent": 50,
+      "isActive": true
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-seed-1",
+      "userId": "u-student-1",
+      "courseId": "c-agniveer-gd",
+      "courseTitle": "Agniveer GD Complete Batch 2026",
+      "amount": 799,
+      "couponCode": "JAIHIND20",
+      "receiptNumber": "RCPT-20260203-01",
+      "status": "paid",
+      "createdAt": "2026-02-03T11:30:00.000Z"
+    }
+  ],
+  "studyMaterials": [
+    {
+      "id": "mat-1",
+      "subject": "Army Special",
+      "chapter": "Defence Organisation",
+      "title": "Indian Army Commands, Regiments & Gallantry Awards",
+      "titleHi": "भारतीय थल सेना कमान, रेजिमेंट व वीरता पुरस्कार",
+      "summary": "Complete revision sheet covering Param Vir Chakra recipients, 7 Army Commands, and joint military exercises.",
+      "content": "1. PARAM VIR CHAKRA (PVC): Highest wartime gallantry award in India. First recipient: Major Somnath Sharma (1947). Youngest recipient: Grenadier Yogendra Singh Yadav (Kargil, 1999).\n\n2. ARMY COMMANDS & HEADQUARTERS:\n- Northern Command: Udhampur\n- Western Command: Chandimandir\n- Eastern Command: Kolkata\n- Southern Command: Pune\n- Central Command: Lucknow\n- South Western Command: Jaipur\n- Army Training Command (ARTRAC): Shimla\n\n3. IMPORTANT JOINT EXERCISES:\n- Yudh Abhyas & Vajra Prahar: India - USA\n- Shakti / Varuna / Garuda: India - France\n- Surya Kiran: India - Nepal\n- Dharma Guardian: India - Japan",
+      "isFree": true,
+      "allowDownload": true,
+      "createdAt": "2026-01-25T08:00:00.000Z"
+    },
+    {
+      "id": "mat-2",
+      "subject": "General Science",
+      "chapter": "Biology & Human Body",
+      "title": "Vitamins, Deficiency Diseases & Blood Groups Chart",
+      "titleHi": "विटामिन, कमी से होने वाले रोग व रक्त समूह चार्ट",
+      "summary": "High-yield tabular notes for Agniveer GD & Nursing Assistant science section.",
+      "content": "VITAMINS & SCIENTIFIC NAMES:\n- Vitamin A (Retinol): Deficiency -> Night Blindness\n- Vitamin B1 (Thiamine): Deficiency -> Beriberi\n- Vitamin C (Ascorbic Acid): Deficiency -> Scurvy\n- Vitamin D (Calciferol): Deficiency -> Rickets\n- Vitamin K (Phylloquinone): Helps in blood clotting\n\nBLOOD GROUPS:\n- Universal Donor: O Negative\n- Universal Recipient: AB Positive\n- Normal Human Blood pH: 7.35 to 7.45",
+      "isFree": true,
+      "allowDownload": true,
+      "createdAt": "2026-01-28T08:00:00.000Z"
+    },
+    {
+      "id": "mat-3",
+      "subject": "Mathematics",
+      "chapter": "Mensuration & Algebra",
+      "title": "2D & 3D Geometry Formulas Formula Sheet",
+      "titleHi": "क्षेत्रमिति 2D व 3D सूत्र संग्रह",
+      "summary": "All area, perimeter, surface area, and volume formulas needed for Army CEE.",
+      "content": "MENSURATION QUICK FORMULAS:\n- Circle Area: pi * r^2 | Circumference: 2 * pi * r\n- Cylinder Volume: pi * r^2 * h | Curved Surface Area: 2 * pi * r * h\n- Cone Volume: (1/3) * pi * r^2 * h\n- Sphere Volume: (4/3) * pi * r^3 | Surface Area: 4 * pi * r^2\n- Pythagoras Theorem: Hypotenuse^2 = Base^2 + Perpendicular^2",
+      "isFree": true,
+      "allowDownload": true,
+      "createdAt": "2026-02-01T08:00:00.000Z"
+    },
+    {
+      "id": "mat-4",
+      "subject": "General Knowledge",
+      "chapter": "Indian Constitution",
+      "title": "Fundamental Rights, Articles & Schedules Summary",
+      "titleHi": "मौलिक अधिकार, प्रमुख अनुच्छेद एवं अनुसूचियाँ",
+      "summary": "Concise Polity revision sheet covering Articles 12-51A and Constitutional Amendments.",
+      "content": "KEY CONSTITUTIONAL FACTS:\n- Article 14: Equality before Law\n- Article 17: Abolition of Untouchability\n- Article 21A: Right to Free & Compulsory Education (6-14 years)\n- Article 32: Right to Constitutional Remedies (Heart & Soul of Constitution - Dr. B.R. Ambedkar)\n- Minimum age for Lok Sabha: 25 years | Rajya Sabha: 30 years | President: 35 years",
+      "isFree": true,
+      "allowDownload": true,
+      "createdAt": "2026-02-04T08:00:00.000Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "userId": "u-student-1",
+      "materialId": "mat-1"
+    }
+  ],
+  "tests": [
+    {
+      "id": "t-daily-gk-1",
+      "courseId": null,
+      "title": "Daily Army GK & Defence Quiz #1",
+      "titleHi": "दैनिक आर्मी सामान्य ज्ञान क्विज़ #1",
+      "category": "Daily Quiz",
+      "subject": "General Knowledge",
+      "durationMinutes": 10,
+      "totalMarks": 10,
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.5,
+      "isPublished": true,
+      "isFree": true,
+      "createdAt": "2026-02-01T08:00:00.000Z"
+    },
+    {
+      "id": "t-agniveer-gd-mock-1",
+      "courseId": "c-agniveer-gd",
+      "title": "Agniveer GD Full Pattern Mock Test #1",
+      "titleHi": "अग्निवीर जीडी पूर्ण पैटर्न मॉक टेस्ट #1",
+      "category": "Full Mock Test",
+      "subject": "All Subjects",
+      "durationMinutes": 25,
+      "totalMarks": 20,
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.5,
+      "isPublished": true,
+      "isFree": true,
+      "createdAt": "2026-02-03T08:00:00.000Z"
+    },
+    {
+      "id": "t-science-drill",
+      "courseId": "c-agniveer-tech",
+      "title": "General Science & Physics Rapid Drill",
+      "titleHi": "सामान्य विज्ञान व भौतिकी त्वरित अभ्यास",
+      "category": "Subject-wise Test",
+      "subject": "General Science",
+      "durationMinutes": 12,
+      "totalMarks": 12,
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.5,
+      "isPublished": true,
+      "isFree": true,
+      "createdAt": "2026-02-05T08:00:00.000Z"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-101",
+      "testId": "t-daily-gk-1",
+      "questionText": "Where is the Integrated Headquarters of the Ministry of Defence (Army) located?",
+      "questionTextHi": "रक्षा मंत्रालय (थल सेना) का एकीकृत मुख्यालय कहाँ स्थित है?",
+      "optionA": "Dehradun",
+      "optionB": "New Delhi",
+      "optionC": "Pune",
+      "optionD": "Shimla",
+      "correctOption": "B",
+      "explanation": "Integrated Headquarters of Ministry of Defence (Army) is located in New Delhi.",
+      "sortOrder": 1
+    },
+    {
+      "id": "q-102",
+      "testId": "t-daily-gk-1",
+      "questionText": "Which Indian Army Command is headquartered at Udhampur?",
+      "questionTextHi": "भारतीय थल सेना के किस कमान का मुख्यालय उधमपुर में है?",
+      "optionA": "Western Command",
+      "optionB": "Eastern Command",
+      "optionC": "Northern Command",
+      "optionD": "Central Command",
+      "correctOption": "C",
+      "explanation": "Northern Command of the Indian Army is headquartered in Udhampur, Jammu & Kashmir.",
+      "sortOrder": 2
+    },
+    {
+      "id": "q-103",
+      "testId": "t-daily-gk-1",
+      "questionText": "Who was the first recipient of India’s highest wartime gallantry award, the Param Vir Chakra?",
+      "questionTextHi": "भारत के सर्वोच्च युद्धकालीन वीरता पुरस्कार परमवीर चक्र के प्रथम प्राप्तकर्ता कौन थे?",
+      "optionA": "Maj. Somnath Sharma",
+      "optionB": "Capt. Vikram Batra",
+      "optionC": "Subedar Joginder Singh",
+      "optionD": "Maj. Shaitan Singh",
+      "correctOption": "A",
+      "explanation": "Major Somnath Sharma (4th Battalion, Kumaon Regiment) was posthumously awarded the first Param Vir Chakra in 1947.",
+      "sortOrder": 3
+    },
+    {
+      "id": "q-104",
+      "testId": "t-daily-gk-1",
+      "questionText": "Indian Army Day is observed every year on which date?",
+      "questionTextHi": "प्रतिवर्ष भारतीय थल सेना दिवस किस तिथि को मनाया जाता है?",
+      "optionA": "8 October",
+      "optionB": "4 December",
+      "optionC": "15 January",
+      "optionD": "26 July",
+      "correctOption": "C",
+      "explanation": "Army Day is celebrated on 15 January to commemorate Field Marshal K.M. Cariappa taking over as the first Indian Commander-in-Chief in 1949.",
+      "sortOrder": 4
+    },
+    {
+      "id": "q-105",
+      "testId": "t-daily-gk-1",
+      "questionText": "Where is the Indian Military Academy (IMA) situated?",
+      "questionTextHi": "भारतीय सैन्य अकादमी (IMA) कहाँ स्थित है?",
+      "optionA": "Khadakwasla",
+      "optionB": "Dehradun",
+      "optionC": "Gaya",
+      "optionD": "Wellington",
+      "correctOption": "B",
+      "explanation": "The Indian Military Academy (IMA) is located in Dehradun, Uttarakhand.",
+      "sortOrder": 5
+    },
+    {
+      "id": "q-201",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Which line demarcates the boundary between India and China in the Eastern sector?",
+      "questionTextHi": "पूर्वी क्षेत्र में भारत और चीन के बीच की सीमा को कौन-सी रेखा निर्धारित करती है?",
+      "optionA": "Radcliffe Line",
+      "optionB": "Durand Line",
+      "optionC": "McMahon Line",
+      "optionD": "Maginot Line",
+      "correctOption": "C",
+      "explanation": "The McMahon Line serves as the boundary between Northeast India and Tibet/China.",
+      "sortOrder": 1
+    },
+    {
+      "id": "q-202",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "What is the SI unit of Electric Current?",
+      "questionTextHi": "विद्युत धारा की SI इकाई क्या है?",
+      "optionA": "Volt",
+      "optionB": "Ohm",
+      "optionC": "Ampere",
+      "optionD": "Watt",
+      "correctOption": "C",
+      "explanation": "Ampere (A) is the SI base unit of electric current.",
+      "sortOrder": 2
+    },
+    {
+      "id": "q-203",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Deficiency of Vitamin C leads to which disease?",
+      "questionTextHi": "विटामिन C की कमी से कौन-सा रोग होता है?",
+      "optionA": "Rickets",
+      "optionB": "Scurvy",
+      "optionC": "Beriberi",
+      "optionD": "Goitre",
+      "correctOption": "B",
+      "explanation": "Vitamin C (Ascorbic Acid) deficiency causes Scurvy (bleeding gums).",
+      "sortOrder": 3
+    },
+    {
+      "id": "q-204",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "If a cadet runs 36 km/h, what is his speed in metres per second (m/s)?",
+      "questionTextHi": "यदि कोई कैडेट 36 किमी/घंटा की गति से दौड़ता है, तो मीटर/सेकंड में उसकी गति क्या होगी?",
+      "optionA": "10 m/s",
+      "optionB": "12 m/s",
+      "optionC": "15 m/s",
+      "optionD": "18 m/s",
+      "correctOption": "A",
+      "explanation": "36 x (5/18) = 10 m/s.",
+      "sortOrder": 4
+    },
+    {
+      "id": "q-205",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Find the Simple Interest on Rs. 5,000 at 8% per annum for 3 years.",
+      "questionTextHi": "5,000 रुपये पर 8% वार्षिक ब्याज की दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionA": "Rs. 1,000",
+      "optionB": "Rs. 1,200",
+      "optionC": "Rs. 1,400",
+      "optionD": "Rs. 1,500",
+      "correctOption": "B",
+      "explanation": "SI = (P x R x T) / 100 = (5000 x 8 x 3) / 100 = Rs. 1,200.",
+      "sortOrder": 5
+    },
+    {
+      "id": "q-206",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Which Article of the Indian Constitution abolishes Untouchability?",
+      "questionTextHi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता को समाप्त करता है?",
+      "optionA": "Article 14",
+      "optionB": "Article 15",
+      "optionC": "Article 17",
+      "optionD": "Article 21",
+      "correctOption": "C",
+      "explanation": "Article 17 of the Indian Constitution abolishes untouchability and forbids its practice in any form.",
+      "sortOrder": 6
+    },
+    {
+      "id": "q-207",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Which gas is most abundant in Earth’s atmosphere?",
+      "questionTextHi": "पृथ्वी के वायुमंडल में कौन-सी गैस सर्वाधिक मात्रा में पाई जाती है?",
+      "optionA": "Oxygen",
+      "optionB": "Nitrogen",
+      "optionC": "Carbon Dioxide",
+      "optionD": "Argon",
+      "correctOption": "B",
+      "explanation": "Nitrogen makes up approximately 78% of Earth’s atmosphere.",
+      "sortOrder": 7
+    },
+    {
+      "id": "q-208",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Complete the series: 3, 9, 27, 81, ?",
+      "questionTextHi": "श्रृंखला पूर्ण करें: 3, 9, 27, 81, ?",
+      "optionA": "162",
+      "optionB": "243",
+      "optionC": "216",
+      "optionD": "324",
+      "correctOption": "B",
+      "explanation": "Each term is multiplied by 3: 81 x 3 = 243.",
+      "sortOrder": 8
+    },
+    {
+      "id": "q-209",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "Which river is known as the \"Dakshina Ganga\"?",
+      "questionTextHi": "किस नदी को \"दक्षिण गंगा\" के नाम से जाना जाता है?",
+      "optionA": "Krishna",
+      "optionB": "Kaveri",
+      "optionC": "Godavari",
+      "optionD": "Narmada",
+      "correctOption": "C",
+      "explanation": "Godavari is the largest peninsular river and is known as Dakshina Ganga.",
+      "sortOrder": 9
+    },
+    {
+      "id": "q-210",
+      "testId": "t-agniveer-gd-mock-1",
+      "questionText": "What is the average of the first five prime numbers?",
+      "questionTextHi": "प्रथम पाँच अभाज्य संख्याओं का औसत क्या है?",
+      "optionA": "5.0",
+      "optionB": "5.6",
+      "optionC": "6.2",
+      "optionD": "4.8",
+      "correctOption": "B",
+      "explanation": "First five primes: 2 + 3 + 5 + 7 + 11 = 28. Average = 28 / 5 = 5.6.",
+      "sortOrder": 10
+    },
+    {
+      "id": "q-301",
+      "testId": "t-science-drill",
+      "questionText": "What is the chemical formula of Common Salt?",
+      "questionTextHi": "साधारण नमक का रासायनिक सूत्र क्या है?",
+      "optionA": "KCl",
+      "optionB": "NaCl",
+      "optionC": "NaOH",
+      "optionD": "CaCl2",
+      "correctOption": "B",
+      "explanation": "Sodium Chloride (NaCl) is common table salt.",
+      "sortOrder": 1
+    },
+    {
+      "id": "q-302",
+      "testId": "t-science-drill",
+      "questionText": "Which blood group is known as the Universal Donor?",
+      "questionTextHi": "किस रक्त समूह को सर्वदाता (Universal Donor) कहा जाता है?",
+      "optionA": "AB+",
+      "optionB": "O-",
+      "optionC": "A+",
+      "optionD": "B-",
+      "correctOption": "B",
+      "explanation": "O Negative (O-) red blood cells lack A, B, and Rh antigens.",
+      "sortOrder": 2
+    },
+    {
+      "id": "q-303",
+      "testId": "t-science-drill",
+      "questionText": "At what angle of projection does a projectile achieve maximum horizontal range?",
+      "questionTextHi": "किस प्रक्षेपण कोण पर किसी प्रक्षेप्य की क्षैतिज परास अधिकतम होती है?",
+      "optionA": "30 degrees",
+      "optionB": "45 degrees",
+      "optionC": "60 degrees",
+      "optionD": "90 degrees",
+      "correctOption": "B",
+      "explanation": "Range R = (u^2 sin 2θ)/g is maximum when sin 2θ = 1, i.e., θ = 45 degrees.",
+      "sortOrder": 3
+    },
+    {
+      "id": "q-304",
+      "testId": "t-science-drill",
+      "questionText": "Which mirror is used in vehicle headlights to produce a parallel beam of light?",
+      "questionTextHi": "वाहनों की हेडलाइट में समानांतर प्रकाश किरण पुंज के लिए किस दर्पण का उपयोग होता है?",
+      "optionA": "Convex mirror",
+      "optionB": "Concave mirror",
+      "optionC": "Plane mirror",
+      "optionD": "Cylindrical mirror",
+      "correctOption": "B",
+      "explanation": "A concave mirror reflects light from its focus as a strong parallel beam.",
+      "sortOrder": 4
+    },
+    {
+      "id": "q-305",
+      "testId": "t-science-drill",
+      "questionText": "Sound waves travel fastest in which medium?",
+      "questionTextHi": "ध्वनि तरंगें किस माध्यम में सबसे तेज चलती हैं?",
+      "optionA": "Vacuum",
+      "optionB": "Air",
+      "optionC": "Water",
+      "optionD": "Steel (Solid)",
+      "correctOption": "D",
+      "explanation": "Sound travels fastest in solids due to high elasticity and closely packed molecules.",
+      "sortOrder": 5
+    },
+    {
+      "id": "q-306",
+      "testId": "t-science-drill",
+      "questionText": "Which organelle is called the Powerhouse of the Cell?",
+      "questionTextHi": "किस कोशिकांग को कोशिका का पावरहाउस कहा जाता है?",
+      "optionA": "Ribosome",
+      "optionB": "Mitochondria",
+      "optionC": "Nucleus",
+      "optionD": "Golgi body",
+      "correctOption": "B",
+      "explanation": "Mitochondria generate ATP energy through cellular respiration.",
+      "sortOrder": 6
+    }
+  ],
+  "testAttempts": [
+    {
+      "id": "att-1",
+      "testId": "t-agniveer-gd-mock-1",
+      "testTitle": "Agniveer GD Full Pattern Mock Test #1",
+      "userId": "u-student-2",
+      "answers": {},
+      "score": 17.5,
+      "totalMarks": 20,
+      "correctCount": 9,
+      "incorrectCount": 1,
+      "unattemptedCount": 0,
+      "submittedAt": "2026-02-08T14:20:00.000Z"
+    },
+    {
+      "id": "att-2",
+      "testId": "t-daily-gk-1",
+      "testTitle": "Daily Army GK & Defence Quiz #1",
+      "userId": "u-student-2",
+      "answers": {},
+      "score": 10,
+      "totalMarks": 10,
+      "correctCount": 5,
+      "incorrectCount": 0,
+      "unattemptedCount": 0,
+      "submittedAt": "2026-02-09T10:15:00.000Z"
+    },
+    {
+      "id": "att-3",
+      "testId": "t-agniveer-gd-mock-1",
+      "testTitle": "Agniveer GD Full Pattern Mock Test #1",
+      "userId": "u-student-3",
+      "answers": {},
+      "score": 15,
+      "totalMarks": 20,
+      "correctCount": 8,
+      "incorrectCount": 2,
+      "unattemptedCount": 0,
+      "submittedAt": "2026-02-09T16:40:00.000Z"
+    },
+    {
+      "id": "att-4",
+      "testId": "t-daily-gk-1",
+      "testTitle": "Daily Army GK & Defence Quiz #1",
+      "userId": "u-student-1",
+      "answers": {},
+      "score": 7.5,
+      "totalMarks": 10,
+      "correctCount": 4,
+      "incorrectCount": 1,
+      "unattemptedCount": 0,
+      "submittedAt": "2026-02-10T09:10:00.000Z"
+    }
+  ],
+  "currentAffairs": [
+    {
+      "id": "ca-1",
+      "title": "Indigenous Air Defence & Radar Integration Milestone",
+      "titleHi": "स्वदेशी वायु रक्षा एवं रडार एकीकरण की महत्वपूर्ण उपलब्धि",
+      "category": "Defence",
+      "frequency": "Daily",
+      "content": "Recent trials of indigenous medium-range surface-to-air systems strengthened multi-layered tactical air defence readiness. Important GK takeaway: DRDO develops Akash and QRSAM surface-to-air missile systems.",
+      "contentHi": "स्वदेशी मध्यम दूरी की सतह से हवा में मार करने वाली प्रणालियों के परीक्षण ने सामरिक वायु रक्षा को मजबूत किया। मुख्य परीक्षा तथ्य: आकाश और QRSAM मिसाइल प्रणालियाँ DRDO द्वारा विकसित हैं।",
+      "publishedDate": "2026-12-02"
+    },
+    {
+      "id": "ca-2",
+      "title": "Agniveer CEE Online Practice Window & Document Checklist",
+      "titleHi": "अग्निवीर CEE ऑनलाइन अभ्यास एवं दस्तावेज़ जांच सूची",
+      "category": "Govt Updates",
+      "frequency": "Weekly",
+      "content": "Candidates preparing for upcoming Army rallies should keep their 10th/12th mark sheets, Aadhaar-linked mobile number, domicile certificate, and NCC A/B/C certificates (for bonus marks) verified in advance.",
+      "contentHi": "आगामी आर्मी भर्ती रैली की तैयारी करने वाले अभ्यर्थी 10वीं/12वीं की अंकतालिका, आधार-लिंक्ड मोबाइल नंबर, निवास प्रमाणपत्र व एनसीसी A/B/C प्रमाणपत्र पहले से तैयार रखें।",
+      "publishedDate": "2026-11-30"
+    },
+    {
+      "id": "ca-3",
+      "title": "Bilateral Exercise Surya Kiran Highlights Mountain Warfare",
+      "titleHi": "संयुक्त सैन्य अभ्यास सूर्य किरण में पर्वतीय युद्ध कौशल का प्रदर्शन",
+      "category": "Defence",
+      "frequency": "Monthly",
+      "content": "Exercise Surya Kiran is conducted annually between the Indian Army and the Nepali Army to enhance interoperability in jungle warfare and counter-terrorism operations.",
+      "contentHi": "सूर्य किरण अभ्यास प्रतिवर्ष भारतीय सेना और नेपाली सेना के बीच जंगल युद्ध और आतंकवाद-रोधी अभियानों में समन्वय बढ़ाने हेतु आयोजित किया जाता है।",
+      "publishedDate": "2026-11-26"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-1",
+      "certificateCode": "APK-CERT-2026-101",
+      "userId": "u-student-1",
+      "studentName": "Surya Pratap Singh",
+      "courseId": "c-foundation",
+      "courseTitle": "Army Foundation Free Starter",
+      "issuedAt": "2026-02-06T12:00:00.000Z"
+    }
+  ],
+  "doubts": [
+    {
+      "id": "dbt-1",
+      "userId": "u-student-1",
+      "studentName": "Surya Pratap Singh",
+      "courseId": "c-agniveer-gd",
+      "courseTitle": "Agniveer GD Complete Batch 2026",
+      "question": "How many bonus marks are awarded in Agniveer GD CEE for an NCC \"C\" Certificate holder?",
+      "teacherReply": "For Agniveer GD & Tradesmen categories, an NCC \"C\" Certificate awards 20 bonus marks in the final merit calculation. Keep practicing mock tests to stay well above cut-off!",
+      "repliedByName": "Kuldeep Singh",
+      "createdAt": "2026-02-08T11:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "Agniveer GD Full Mock Test #1 Live",
+      "body": "Attempt the new negative-marking CBT practice test and compare your score on the All-India Leaderboard.",
+      "category": "Test",
+      "createdAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "title": "Festival Batch Offer: Use Code JAIHIND20",
+      "body": "Apply coupon code JAIHIND20 at checkout to receive 20% off any Agniveer paid batch.",
+      "category": "Offer",
+      "createdAt": "2026-11-29T10:30:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log-58bb4aae",
+      "actorName": "Kuldeep Singh",
+      "action": "UPDATE_UI_CONTROLS",
+      "details": "Edited / toggled app buttons & navigation",
+      "createdAt": "2026-12-03T09:28:00.014Z"
+    },
+    {
+      "id": "log-f0afb022",
+      "actorName": "Kuldeep Singh",
+      "action": "UPDATE_PAYMENT_GATEWAY",
+      "details": "Updated direct payment setup (Mode: both, UPI: kuldeep@upi)",
+      "createdAt": "2026-12-03T09:28:00.009Z"
+    },
+    {
+      "id": "log-551e5c26",
+      "actorName": "Kuldeep Singh",
+      "action": "DELETE_COURSE",
+      "details": "Deleted course \"Temp Test Course\" and its lessons",
+      "createdAt": "2026-12-03T09:28:00.003Z"
+    },
+    {
+      "id": "log-a15b5694",
+      "actorName": "Kuldeep Singh",
+      "action": "CREATE_COURSE",
+      "details": "Temp Test Course",
+      "createdAt": "2026-12-03T09:27:59.986Z"
+    },
+    {
+      "id": "log-1",
+      "actorName": "Kuldeep Singh",
+      "action": "INITIALIZE_PLATFORM",
+      "details": "Seeded Army Prep With Kuldeep batches, mock test series, and Super Admin controls.",
+      "createdAt": "2026-01-10T08:00:00.000Z"
+    }
+  ]
+}
